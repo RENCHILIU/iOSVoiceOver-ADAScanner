@@ -7,11 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0840182EED5183526A2F1F36 /* HealthyBaselineViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1691111BCD69C78ABCFEA51D /* HealthyBaselineViewController.swift */; };
 		298491A6BAC14CCB036D9C4E /* DemoScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72E1075816DF27E31712AC58 /* DemoScreen.swift */; };
 		5049432704E9DBC498C99D2D /* AppLaunchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD71CE99E672C490E0496364 /* AppLaunchUITests.swift */; };
+		7E6A9A19FF94C15532318375 /* DemoCatalogViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82C63E30327B800618D3A30D /* DemoCatalogViewControllerTests.swift */; };
+		9B6BBCA5EB70F9F4239C78B1 /* BrokenButtonsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01CC672720EA3ECB32FB046 /* BrokenButtonsViewController.swift */; };
 		A44C3F897B1AA8E5A5904BA1 /* RootNavigationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B72EB14A35E6972265D7D0C0 /* RootNavigationController.swift */; };
+		A99C8A758657A69FD359C4E9 /* DynamicTypeStressViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1171E7F5709BAF645826EB9A /* DynamicTypeStressViewController.swift */; };
 		B25C52CBC99B2EBB19DD1882 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F5C9157BB93B305865E60FE /* AppDelegate.swift */; };
 		C75DB343A92051EEEB0FB343 /* DemoCatalogViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782472C789A51D0D0ACAB2A0 /* DemoCatalogViewController.swift */; };
+		E018BA9057723414E60A888B /* BrokenFormViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DF726864D0F4B6DCABB2633 /* BrokenFormViewController.swift */; };
 		F9E7F5F6C0C5A899F21DA631 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56F34C608AA3BFAF91C79DED /* SceneDelegate.swift */; };
 /* End PBXBuildFile section */
 
@@ -33,14 +38,19 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		1171E7F5709BAF645826EB9A /* DynamicTypeStressViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DynamicTypeStressViewController.swift; sourceTree = "<group>"; };
+		1691111BCD69C78ABCFEA51D /* HealthyBaselineViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthyBaselineViewController.swift; sourceTree = "<group>"; };
 		1E545F3720E6362B5C47DC69 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		3F8F3DAC9676BA8B52B54FD8 /* ADAhelperTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ADAhelperTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		56F34C608AA3BFAF91C79DED /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		72E1075816DF27E31712AC58 /* DemoScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoScreen.swift; sourceTree = "<group>"; };
 		782472C789A51D0D0ACAB2A0 /* DemoCatalogViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoCatalogViewController.swift; sourceTree = "<group>"; };
+		7DF726864D0F4B6DCABB2633 /* BrokenFormViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrokenFormViewController.swift; sourceTree = "<group>"; };
 		7F5C9157BB93B305865E60FE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		82C63E30327B800618D3A30D /* DemoCatalogViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoCatalogViewControllerTests.swift; sourceTree = "<group>"; };
 		B72EB14A35E6972265D7D0C0 /* RootNavigationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootNavigationController.swift; sourceTree = "<group>"; };
 		BD71CE99E672C490E0496364 /* AppLaunchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLaunchUITests.swift; sourceTree = "<group>"; };
+		C01CC672720EA3ECB32FB046 /* BrokenButtonsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrokenButtonsViewController.swift; sourceTree = "<group>"; };
 		DA9AD70B521BA3584C527D8F /* ADAhelper.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ADAhelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E0CD6D409552957DC069E83D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		E28E3B50417B442DB9CAB464 /* ADAhelperUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ADAhelperUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -71,6 +81,7 @@
 			isa = PBXGroup;
 			children = (
 				E0CD6D409552957DC069E83D /* Info.plist */,
+				7678C30C11AB5D189918371F /* App */,
 			);
 			path = ADAhelperTests;
 			sourceTree = "<group>";
@@ -85,11 +96,31 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		7678C30C11AB5D189918371F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				82C63E30327B800618D3A30D /* DemoCatalogViewControllerTests.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A79D40BA9F4B3067B6C295BF /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				C01CC672720EA3ECB32FB046 /* BrokenButtonsViewController.swift */,
+				7DF726864D0F4B6DCABB2633 /* BrokenFormViewController.swift */,
+				1171E7F5709BAF645826EB9A /* DynamicTypeStressViewController.swift */,
+				1691111BCD69C78ABCFEA51D /* HealthyBaselineViewController.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
 		B549716F683669AA012E0190 /* Demo */ = {
 			isa = PBXGroup;
 			children = (
 				782472C789A51D0D0ACAB2A0 /* DemoCatalogViewController.swift */,
 				72E1075816DF27E31712AC58 /* DemoScreen.swift */,
+				A79D40BA9F4B3067B6C295BF /* Screens */,
 			);
 			path = Demo;
 			sourceTree = "<group>";
@@ -210,6 +241,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7E6A9A19FF94C15532318375 /* DemoCatalogViewControllerTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -226,8 +258,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				B25C52CBC99B2EBB19DD1882 /* AppDelegate.swift in Sources */,
+				9B6BBCA5EB70F9F4239C78B1 /* BrokenButtonsViewController.swift in Sources */,
+				E018BA9057723414E60A888B /* BrokenFormViewController.swift in Sources */,
 				C75DB343A92051EEEB0FB343 /* DemoCatalogViewController.swift in Sources */,
 				298491A6BAC14CCB036D9C4E /* DemoScreen.swift in Sources */,
+				A99C8A758657A69FD359C4E9 /* DynamicTypeStressViewController.swift in Sources */,
+				0840182EED5183526A2F1F36 /* HealthyBaselineViewController.swift in Sources */,
 				A44C3F897B1AA8E5A5904BA1 /* RootNavigationController.swift in Sources */,
 				F9E7F5F6C0C5A899F21DA631 /* SceneDelegate.swift in Sources */,
 			);
