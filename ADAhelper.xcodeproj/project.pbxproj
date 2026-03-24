@@ -7,14 +7,18 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0433889C76D1CEE0231227F2 /* TextLayoutRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1905116A491AF991A844BF0 /* TextLayoutRules.swift */; };
 		0840182EED5183526A2F1F36 /* HealthyBaselineViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1691111BCD69C78ABCFEA51D /* HealthyBaselineViewController.swift */; };
+		08C4D0629A845D3722EF261A /* ContentQualityRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D709022AF3F531795B1BBC56 /* ContentQualityRulesTests.swift */; };
 		0A95F00407D27178C56532CF /* RuleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58C2111FBC8E95C0CBC922C8 /* RuleEngine.swift */; };
 		1591B9F7DFE5F91A22CA77FA /* ScanFlowCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB4BC9F231E6D5BAB4EBAB9 /* ScanFlowCoordinator.swift */; };
 		193DFFD2932837E3C756C16F /* SemanticsRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045D1FACCED654E625A5D892 /* SemanticsRulesTests.swift */; };
+		19B99211DA05C157337CB6D2 /* TextLayoutRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C6BD02C4DF8F6044B2EF2C4 /* TextLayoutRulesTests.swift */; };
 		1D2B0011AEEE6A0998FBA921 /* CollectedElementFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A7C92CCF085988649856C21 /* CollectedElementFactory.swift */; };
 		1DA2C43ABBB2660BC1DDECFD /* TestViewFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD1F83DE1C7D4316E45A341E /* TestViewFactory.swift */; };
 		298491A6BAC14CCB036D9C4E /* DemoScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72E1075816DF27E31712AC58 /* DemoScreen.swift */; };
 		3FC1D615EA2A4809C5B7ED92 /* Issue.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3D90F03424863263AF7A75D /* Issue.swift */; };
+		4265366C7A58F81E1EFD878B /* InteractionRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8471D5ACF09759DD19C7205 /* InteractionRules.swift */; };
 		5049432704E9DBC498C99D2D /* AppLaunchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD71CE99E672C490E0496364 /* AppLaunchUITests.swift */; };
 		6BB24AEC32416E7994827597 /* VisibilityEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C6220E2CB7705422B367011 /* VisibilityEvaluator.swift */; };
 		7369E31781A55F29F0C26054 /* DiscoverabilityRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59928A78243DF5926DA91900 /* DiscoverabilityRules.swift */; };
@@ -22,6 +26,7 @@
 		7FFAD82A743F829B230EDAE3 /* ScanSummaryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B49B70BC8812534795BC471 /* ScanSummaryViewController.swift */; };
 		918F06A0FCF0C56913BC8682 /* SemanticsRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 805F643B897AE58DB9E5116A /* SemanticsRules.swift */; };
 		9B6BBCA5EB70F9F4239C78B1 /* BrokenButtonsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01CC672720EA3ECB32FB046 /* BrokenButtonsViewController.swift */; };
+		9CCB8C66576C655BEEAB8781 /* ContentQualityRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE7073D6E243E39109A069D /* ContentQualityRules.swift */; };
 		A0EBEA243CE94F436424E7B3 /* ElementPathBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102843A5AF588DA7F6B3500D /* ElementPathBuilder.swift */; };
 		A11D45CC455BD0601F380CF9 /* AccessibilityRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB6F6549ABEA869A498C0518 /* AccessibilityRule.swift */; };
 		A44C3F897B1AA8E5A5904BA1 /* RootNavigationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B72EB14A35E6972265D7D0C0 /* RootNavigationController.swift */; };
@@ -38,6 +43,7 @@
 		C831FD68C9EF5EC8B73B400C /* ScanFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF951D8F1BA2BFE8DF6F1D9F /* ScanFlowUITests.swift */; };
 		DD2AB19F76CD4944E5493A97 /* ViewTreeCollectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F5C1D17A0FED9045733311 /* ViewTreeCollectorTests.swift */; };
 		E018BA9057723414E60A888B /* BrokenFormViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DF726864D0F4B6DCABB2633 /* BrokenFormViewController.swift */; };
+		E1F090078671EBCADA11AA91 /* InteractionRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8272DAF2F0B267352958F90 /* InteractionRulesTests.swift */; };
 		E7C6ECFA5D4D4901C776762D /* ReportPreviewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D96C714D2F26C94E2483249 /* ReportPreviewViewController.swift */; };
 		EE6D209A8493D872A39CF786 /* IssueListDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 164FB33BA6FF833897BDE28C /* IssueListDataSource.swift */; };
 		F38531397EC22999621C17B8 /* CollectedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DBAE3504765A688B3858980 /* CollectedScreen.swift */; };
@@ -77,6 +83,7 @@
 		56F34C608AA3BFAF91C79DED /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		58C2111FBC8E95C0CBC922C8 /* RuleEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleEngine.swift; sourceTree = "<group>"; };
 		59928A78243DF5926DA91900 /* DiscoverabilityRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverabilityRules.swift; sourceTree = "<group>"; };
+		5C6BD02C4DF8F6044B2EF2C4 /* TextLayoutRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextLayoutRulesTests.swift; sourceTree = "<group>"; };
 		5FD6A1051A80CE13305C19FD /* ScanSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanSession.swift; sourceTree = "<group>"; };
 		72E1075816DF27E31712AC58 /* DemoScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoScreen.swift; sourceTree = "<group>"; };
 		782472C789A51D0D0ACAB2A0 /* DemoCatalogViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoCatalogViewController.swift; sourceTree = "<group>"; };
@@ -92,14 +99,19 @@
 		98F5C1D17A0FED9045733311 /* ViewTreeCollectorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewTreeCollectorTests.swift; sourceTree = "<group>"; };
 		9A38BB332544AA0EAEFECA66 /* ScreenContextResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenContextResolver.swift; sourceTree = "<group>"; };
 		A52E047AADD2718607F441A6 /* CollectedElement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectedElement.swift; sourceTree = "<group>"; };
+		A8471D5ACF09759DD19C7205 /* InteractionRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionRules.swift; sourceTree = "<group>"; };
+		AAE7073D6E243E39109A069D /* ContentQualityRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentQualityRules.swift; sourceTree = "<group>"; };
+		B1905116A491AF991A844BF0 /* TextLayoutRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextLayoutRules.swift; sourceTree = "<group>"; };
 		B72EB14A35E6972265D7D0C0 /* RootNavigationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootNavigationController.swift; sourceTree = "<group>"; };
 		BD71CE99E672C490E0496364 /* AppLaunchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLaunchUITests.swift; sourceTree = "<group>"; };
 		C01CC672720EA3ECB32FB046 /* BrokenButtonsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrokenButtonsViewController.swift; sourceTree = "<group>"; };
 		D3D90F03424863263AF7A75D /* Issue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Issue.swift; sourceTree = "<group>"; };
+		D709022AF3F531795B1BBC56 /* ContentQualityRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentQualityRulesTests.swift; sourceTree = "<group>"; };
 		DA9AD70B521BA3584C527D8F /* ADAhelper.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ADAhelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DD1F83DE1C7D4316E45A341E /* TestViewFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestViewFactory.swift; sourceTree = "<group>"; };
 		E0CD6D409552957DC069E83D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		E28E3B50417B442DB9CAB464 /* ADAhelperUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ADAhelperUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E8272DAF2F0B267352958F90 /* InteractionRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionRulesTests.swift; sourceTree = "<group>"; };
 		E85AB731937103326AE1E484 /* ViewTreeCollector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewTreeCollector.swift; sourceTree = "<group>"; };
 		EB6F6549ABEA869A498C0518 /* AccessibilityRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityRule.swift; sourceTree = "<group>"; };
 		ED0652B839F70792BD17278A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -175,8 +187,11 @@
 		59E0FDD27EEB75EA54D03B87 /* Scanner */ = {
 			isa = PBXGroup;
 			children = (
+				D709022AF3F531795B1BBC56 /* ContentQualityRulesTests.swift */,
 				7EAAB5CB380C789AE50C5A8C /* DiscoverabilityRulesTests.swift */,
+				E8272DAF2F0B267352958F90 /* InteractionRulesTests.swift */,
 				045D1FACCED654E625A5D892 /* SemanticsRulesTests.swift */,
+				5C6BD02C4DF8F6044B2EF2C4 /* TextLayoutRulesTests.swift */,
 				98F5C1D17A0FED9045733311 /* ViewTreeCollectorTests.swift */,
 			);
 			path = Scanner;
@@ -225,10 +240,13 @@
 			isa = PBXGroup;
 			children = (
 				EB6F6549ABEA869A498C0518 /* AccessibilityRule.swift */,
+				AAE7073D6E243E39109A069D /* ContentQualityRules.swift */,
 				59928A78243DF5926DA91900 /* DiscoverabilityRules.swift */,
+				A8471D5ACF09759DD19C7205 /* InteractionRules.swift */,
 				58C2111FBC8E95C0CBC922C8 /* RuleEngine.swift */,
 				F143EE05561872C142920855 /* RuleHelpers.swift */,
 				805F643B897AE58DB9E5116A /* SemanticsRules.swift */,
+				B1905116A491AF991A844BF0 /* TextLayoutRules.swift */,
 			);
 			path = Rules;
 			sourceTree = "<group>";
@@ -373,10 +391,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				1D2B0011AEEE6A0998FBA921 /* CollectedElementFactory.swift in Sources */,
+				08C4D0629A845D3722EF261A /* ContentQualityRulesTests.swift in Sources */,
 				7E6A9A19FF94C15532318375 /* DemoCatalogViewControllerTests.swift in Sources */,
 				B794AE19ADCB400DDAC30068 /* DiscoverabilityRulesTests.swift in Sources */,
+				E1F090078671EBCADA11AA91 /* InteractionRulesTests.swift in Sources */,
 				193DFFD2932837E3C756C16F /* SemanticsRulesTests.swift in Sources */,
 				1DA2C43ABBB2660BC1DDECFD /* TestViewFactory.swift in Sources */,
+				19B99211DA05C157337CB6D2 /* TextLayoutRulesTests.swift in Sources */,
 				DD2AB19F76CD4944E5493A97 /* ViewTreeCollectorTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -401,12 +422,14 @@
 				E018BA9057723414E60A888B /* BrokenFormViewController.swift in Sources */,
 				B88F35F85E5068E12640578F /* CollectedElement.swift in Sources */,
 				F38531397EC22999621C17B8 /* CollectedScreen.swift in Sources */,
+				9CCB8C66576C655BEEAB8781 /* ContentQualityRules.swift in Sources */,
 				C75DB343A92051EEEB0FB343 /* DemoCatalogViewController.swift in Sources */,
 				298491A6BAC14CCB036D9C4E /* DemoScreen.swift in Sources */,
 				7369E31781A55F29F0C26054 /* DiscoverabilityRules.swift in Sources */,
 				A99C8A758657A69FD359C4E9 /* DynamicTypeStressViewController.swift in Sources */,
 				A0EBEA243CE94F436424E7B3 /* ElementPathBuilder.swift in Sources */,
 				0840182EED5183526A2F1F36 /* HealthyBaselineViewController.swift in Sources */,
+				4265366C7A58F81E1EFD878B /* InteractionRules.swift in Sources */,
 				3FC1D615EA2A4809C5B7ED92 /* Issue.swift in Sources */,
 				EE6D209A8493D872A39CF786 /* IssueListDataSource.swift in Sources */,
 				E7C6ECFA5D4D4901C776762D /* ReportPreviewViewController.swift in Sources */,
@@ -420,6 +443,7 @@
 				F9E7F5F6C0C5A899F21DA631 /* SceneDelegate.swift in Sources */,
 				A64782B53C897511A08BA9D9 /* ScreenContextResolver.swift in Sources */,
 				918F06A0FCF0C56913BC8682 /* SemanticsRules.swift in Sources */,
+				0433889C76D1CEE0231227F2 /* TextLayoutRules.swift in Sources */,
 				C737C00BEE8AE621498627BA /* ViewTreeCollector.swift in Sources */,
 				6BB24AEC32416E7994827597 /* VisibilityEvaluator.swift in Sources */,
 			);

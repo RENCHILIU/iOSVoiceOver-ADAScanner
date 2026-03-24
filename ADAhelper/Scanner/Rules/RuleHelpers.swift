@@ -23,6 +23,15 @@ enum RuleHelpers {
         element.accessibilityTraitsRawValue & trait.rawValue != 0
     }
 
+    static func supportsDynamicTypeCheck(for element: CollectedElement) -> Bool {
+        switch element.className {
+        case "UILabel", "UIButton", "UITextField", "UITextView":
+            return true
+        default:
+            return false
+        }
+    }
+
     static func makeIssue(
         ruleId: String,
         severity: Issue.Severity,

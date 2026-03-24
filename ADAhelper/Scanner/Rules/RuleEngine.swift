@@ -8,6 +8,12 @@ struct RuleEngine {
     }
 
     static var v1: RuleEngine {
-        RuleEngine(rules: DiscoverabilityRules.all + SemanticsRules.all)
+        RuleEngine(
+            rules: DiscoverabilityRules.all
+                + SemanticsRules.all
+                + InteractionRules.all
+                + TextLayoutRules.all
+                + ContentQualityRules.all
+        )
     }
 }
