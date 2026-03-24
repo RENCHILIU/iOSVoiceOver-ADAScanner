@@ -1,0 +1,55 @@
+name: ADAhelper
+options:
+  bundleIdPrefix: com.adahelper
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: 5.10
+targets:
+  ADAhelper:
+    type: application
+    platform: iOS
+    sources:
+      - ADAhelper
+    info:
+      path: ADAhelper/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.adahelper.demo
+        GENERATE_INFOPLIST_FILE: NO
+  ADAhelperTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - ADAhelperTests
+    info:
+      path: ADAhelperTests/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.adahelper.demoTests
+        GENERATE_INFOPLIST_FILE: NO
+    dependencies:
+      - target: ADAhelper
+  ADAhelperUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - ADAhelperUITests
+    info:
+      path: ADAhelperUITests/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.adahelper.demoUITests
+        GENERATE_INFOPLIST_FILE: NO
+    dependencies:
+      - target: ADAhelper
+schemes:
+  ADAhelper:
+    build:
+      targets:
+        ADAhelper: all
+    test:
+      targets:
+        - ADAhelperTests
+        - ADAhelperUITests
