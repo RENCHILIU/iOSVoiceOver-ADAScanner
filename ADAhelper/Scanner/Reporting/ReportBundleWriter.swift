@@ -24,7 +24,7 @@ final class ReportBundleWriter {
         self.screenshotCapturer = screenshotCapturer
     }
 
-    func write(session: ScanSession, sourceWindow: UIWindow?) throws -> ScanReportBundle {
+    func write(session: ScanSession, sourceView: UIView? = nil, sourceWindow: UIWindow?) throws -> ScanReportBundle {
         try fileManager.createDirectory(at: baseDirectoryURL, withIntermediateDirectories: true)
 
         let directoryURL = baseDirectoryURL.appendingPathComponent(
@@ -43,8 +43,14 @@ final class ReportBundleWriter {
         try Data(htmlString.utf8).write(to: htmlURL)
 
         let screenshotURL: URL?
-        if let sourceWindow,
-           let image = screenshotCapturer.capture(from: sourceWindow),
+        if let sourceView,
+           let image = screenshotCapturer.capture(from: sourceView),
+           let pngData = image.pngData() {
+            let targetURL = directoryURL.appendingPathComponent("screenshot.png")
+            try pngData.write(to: targetURL)
+            screenshotURL = targetURL
+        } else if let sourceWindow,
+                  let image = screenshotCapturer.capture(from: sourceWindow),
            let pngData = image.pngData() {
             let targetURL = directoryURL.appendingPathComponent("screenshot.png")
             try pngData.write(to: targetURL)
@@ -62,8 +68,17 @@ final class ReportBundleWriter {
         )
     }
 
-    func write(screen: CollectedScreen, issues: [Issue], sourceWindow: UIWindow?) throws -> ScanReportBundle {
-        try write(session: ScanSession(screen: screen, issues: issues), sourceWindow: sourceWindow)
+    func write(
+        screen: CollectedScreen,
+        issues: [Issue],
+        sourceView: UIView? = nil,
+        sourceWindow: UIWindow?
+    ) throws -> ScanReportBundle {
+        try write(
+            session: ScanSession(screen: screen, issues: issues),
+            sourceView: sourceView,
+            sourceWindow: sourceWindow
+        )
     }
 
     private static func defaultBaseDirectory(fileManager: FileManager) -> URL {

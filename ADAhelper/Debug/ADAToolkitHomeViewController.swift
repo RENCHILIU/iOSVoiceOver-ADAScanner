@@ -2,6 +2,7 @@ import UIKit
 
 final class ADAToolkitHomeViewController: UIViewController {
     private weak var coordinator: ScanFlowCoordinator?
+    private let scanButton = UIButton(type: .system)
 
     init(coordinator: ScanFlowCoordinator) {
         self.coordinator = coordinator
@@ -31,16 +32,30 @@ final class ADAToolkitHomeViewController: UIViewController {
         label.font = .preferredFont(forTextStyle: .title3)
         label.text = "Run accessibility scans and preview reports."
 
-        view.addSubview(label)
+        scanButton.translatesAutoresizingMaskIntoConstraints = false
+        scanButton.configuration = .filled()
+        scanButton.configuration?.title = "Scan Current Screen"
+        scanButton.addTarget(self, action: #selector(scanTapped), for: .touchUpInside)
+
+        let stack = UIStackView(arrangedSubviews: [label, scanButton])
+        stack.translatesAutoresizingMaskIntoConstraints = false
+        stack.axis = .vertical
+        stack.spacing = 20
+
+        view.addSubview(stack)
 
         NSLayoutConstraint.activate([
-            label.leadingAnchor.constraint(equalTo: view.layoutMarginsGuide.leadingAnchor),
-            label.trailingAnchor.constraint(equalTo: view.layoutMarginsGuide.trailingAnchor),
-            label.centerYAnchor.constraint(equalTo: view.centerYAnchor)
+            stack.leadingAnchor.constraint(equalTo: view.layoutMarginsGuide.leadingAnchor),
+            stack.trailingAnchor.constraint(equalTo: view.layoutMarginsGuide.trailingAnchor),
+            stack.centerYAnchor.constraint(equalTo: view.centerYAnchor)
         ])
     }
 
     @objc private func closeTapped() {
         coordinator?.dismissToolkit(from: self)
+    }
+
+    @objc private func scanTapped() {
+        coordinator?.runScan(from: self)
     }
 }
