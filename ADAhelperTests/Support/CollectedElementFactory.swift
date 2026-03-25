@@ -120,7 +120,10 @@ enum CollectedElementFactory {
         numberOfLines: Int? = nil,
         parentPath: String? = nil,
         adjustsFontForContentSizeCategory: Bool = false,
-        textClipped: Bool = false
+        textClipped: Bool = false,
+        foregroundColorHex: String? = nil,
+        backgroundColorHex: String? = nil,
+        depth: Int = 0
     ) -> CollectedElement {
         let resolvedPath = path ?? elementId
         return CollectedElement(
@@ -145,7 +148,10 @@ enum CollectedElementFactory {
             childAccessibilityElementCount: childAccessibilityElementCount,
             numberOfLines: numberOfLines,
             adjustsFontForContentSizeCategory: adjustsFontForContentSizeCategory,
-            textClipped: textClipped
+            textClipped: textClipped,
+            foregroundColorHex: foregroundColorHex,
+            backgroundColorHex: backgroundColorHex,
+            depth: depth
         )
     }
 }

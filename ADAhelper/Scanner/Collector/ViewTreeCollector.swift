@@ -83,7 +83,10 @@ final class ViewTreeCollector {
             childAccessibilityElementCount: countAccessibleDescendants(in: view),
             numberOfLines: numberOfLines(for: view),
             adjustsFontForContentSizeCategory: adjustsFontForContentSizeCategory(for: view),
-            textClipped: textClipped(for: view)
+            textClipped: textClipped(for: view),
+            foregroundColorHex: foregroundColorHex(for: view),
+            backgroundColorHex: backgroundColorHex(for: view),
+            depth: depthInHierarchy(for: view, rootView: rootView)
         )
     }
 
@@ -195,6 +198,36 @@ final class ViewTreeCollector {
         return measuredSize.height > textView.bounds.height + 1 || measuredSize.width > textView.bounds.width + 1
     }
 
+    private func foregroundColorHex(for view: UIView) -> String? {
+        if let label = view as? UILabel {
+            return label.textColor.hexString
+        }
+        if let textField = view as? UITextField {
+            return textField.textColor?.hexString
+        }
+        if let textView = view as? UITextView {
+            return textView.textColor?.hexString
+        }
+        if let button = view as? UIButton {
+            return button.titleColor(for: .normal)?.hexString
+        }
+        return nil
+    }
+
+    private func backgroundColorHex(for view: UIView) -> String? {
+        view.backgroundColor?.hexString
+    }
+
+    private func depthInHierarchy(for view: UIView, rootView: UIView) -> Int {
+        var depth = 0
+        var current: UIView? = view
+        while let parent = current?.superview, current !== rootView {
+            depth += 1
+            current = parent
+        }
+        return depth
+    }
+
     private func textBearingView(for view: UIView) -> (text: String?, font: UIFont, bounds: CGRect)? {
         if let label = view as? UILabel, let font = label.font {
             return (label.text, font, label.bounds)
@@ -213,5 +246,15 @@ final class ViewTreeCollector {
         }
 
         return nil
+    }
+}
+
+private extension UIColor {
+    var hexString: String {
+        var r: CGFloat = 0
+        var g: CGFloat = 0
+        var b: CGFloat = 0
+        getRed(&r, green: &g, blue: &b, alpha: nil)
+        return String(format: "#%02X%02X%02X", Int(r * 255), Int(g * 255), Int(b * 255))
     }
 }

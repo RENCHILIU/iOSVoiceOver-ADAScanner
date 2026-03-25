@@ -44,12 +44,18 @@
 		B7B4FFC42A69C1DFEFE608AB /* RuleHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = F143EE05561872C142920855 /* RuleHelpers.swift */; };
 		B88F35F85E5068E12640578F /* CollectedElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52E047AADD2718607F441A6 /* CollectedElement.swift */; };
 		BADEC46384092165B135B752 /* ADAToolkitHomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 342049937E955173F34A823E /* ADAToolkitHomeViewController.swift */; };
+		BB11111111111111BB111111 /* ColorContrastRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11111111111111AA111111 /* ColorContrastRules.swift */; };
+		BB22222222222222BB222222 /* NavigationOrderRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA22222222222222AA222222 /* NavigationOrderRules.swift */; };
+		BB33333333333333BB333333 /* GroupingRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA33333333333333AA333333 /* GroupingRules.swift */; };
 		BF56DDD6234941929B0B983C /* ScanSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 487C9341B8C57F6246661B59 /* ScanSummary.swift */; };
 		C49AB3B166499E4989C1DACF /* ScreenshotCapturer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA36625662AA1CA028AED15 /* ScreenshotCapturer.swift */; };
 		C737C00BEE8AE621498627BA /* ViewTreeCollector.swift in Sources */ = {isa = PBXBuildFile; fileRef = E85AB731937103326AE1E484 /* ViewTreeCollector.swift */; };
 		C75DB343A92051EEEB0FB343 /* DemoCatalogViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782472C789A51D0D0ACAB2A0 /* DemoCatalogViewController.swift */; };
 		C831FD68C9EF5EC8B73B400C /* ScanFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF951D8F1BA2BFE8DF6F1D9F /* ScanFlowUITests.swift */; };
+		DD11111111111111DD111111 /* ColorContrastRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC11111111111111CC111111 /* ColorContrastRulesTests.swift */; };
+		DD22222222222222DD222222 /* NavigationOrderRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC22222222222222CC222222 /* NavigationOrderRulesTests.swift */; };
 		DD2AB19F76CD4944E5493A97 /* ViewTreeCollectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F5C1D17A0FED9045733311 /* ViewTreeCollectorTests.swift */; };
+		DD33333333333333DD333333 /* GroupingRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC33333333333333CC333333 /* GroupingRulesTests.swift */; };
 		E018BA9057723414E60A888B /* BrokenFormViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DF726864D0F4B6DCABB2633 /* BrokenFormViewController.swift */; };
 		E1F090078671EBCADA11AA91 /* InteractionRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8272DAF2F0B267352958F90 /* InteractionRulesTests.swift */; };
 		E6E899188DBD84096E1DFA41 /* ScanRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41A662AF25A53D016189D3D /* ScanRunner.swift */; };
@@ -113,6 +119,9 @@
 		9A38BB332544AA0EAEFECA66 /* ScreenContextResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenContextResolver.swift; sourceTree = "<group>"; };
 		A52E047AADD2718607F441A6 /* CollectedElement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectedElement.swift; sourceTree = "<group>"; };
 		A8471D5ACF09759DD19C7205 /* InteractionRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionRules.swift; sourceTree = "<group>"; };
+		AA11111111111111AA111111 /* ColorContrastRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorContrastRules.swift; sourceTree = "<group>"; };
+		AA22222222222222AA222222 /* NavigationOrderRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationOrderRules.swift; sourceTree = "<group>"; };
+		AA33333333333333AA333333 /* GroupingRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupingRules.swift; sourceTree = "<group>"; };
 		AAA36625662AA1CA028AED15 /* ScreenshotCapturer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotCapturer.swift; sourceTree = "<group>"; };
 		AAE7073D6E243E39109A069D /* ContentQualityRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentQualityRules.swift; sourceTree = "<group>"; };
 		B1905116A491AF991A844BF0 /* TextLayoutRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextLayoutRules.swift; sourceTree = "<group>"; };
@@ -120,11 +129,14 @@
 		BD71CE99E672C490E0496364 /* AppLaunchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLaunchUITests.swift; sourceTree = "<group>"; };
 		C01CC672720EA3ECB32FB046 /* BrokenButtonsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrokenButtonsViewController.swift; sourceTree = "<group>"; };
 		C998DE0D82F5291C59B3696F /* ReportEncodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportEncodingTests.swift; sourceTree = "<group>"; };
+		CC11111111111111CC111111 /* ColorContrastRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorContrastRulesTests.swift; sourceTree = "<group>"; };
+		CC22222222222222CC222222 /* NavigationOrderRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationOrderRulesTests.swift; sourceTree = "<group>"; };
+		CC33333333333333CC333333 /* GroupingRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupingRulesTests.swift; sourceTree = "<group>"; };
 		D3B8F2D7C9FF8FED4A542EFD /* ReportBundleWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportBundleWriter.swift; sourceTree = "<group>"; };
 		D3D90F03424863263AF7A75D /* Issue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Issue.swift; sourceTree = "<group>"; };
 		D709022AF3F531795B1BBC56 /* ContentQualityRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentQualityRulesTests.swift; sourceTree = "<group>"; };
 		D75CF20A9C66D01C4751AE8C /* ScanSessionFixture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanSessionFixture.swift; sourceTree = "<group>"; };
-		DA9AD70B521BA3584C527D8F /* ADAhelper.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ADAhelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA9AD70B521BA3584C527D8F /* ADAhelper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ADAhelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DD1F83DE1C7D4316E45A341E /* TestViewFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestViewFactory.swift; sourceTree = "<group>"; };
 		E0CD6D409552957DC069E83D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		E28E3B50417B442DB9CAB464 /* ADAhelperUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ADAhelperUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -206,9 +218,12 @@
 		59E0FDD27EEB75EA54D03B87 /* Scanner */ = {
 			isa = PBXGroup;
 			children = (
+				CC11111111111111CC111111 /* ColorContrastRulesTests.swift */,
 				D709022AF3F531795B1BBC56 /* ContentQualityRulesTests.swift */,
 				7EAAB5CB380C789AE50C5A8C /* DiscoverabilityRulesTests.swift */,
+				CC33333333333333CC333333 /* GroupingRulesTests.swift */,
 				E8272DAF2F0B267352958F90 /* InteractionRulesTests.swift */,
+				CC22222222222222CC222222 /* NavigationOrderRulesTests.swift */,
 				C998DE0D82F5291C59B3696F /* ReportEncodingTests.swift */,
 				045D1FACCED654E625A5D892 /* SemanticsRulesTests.swift */,
 				5C6BD02C4DF8F6044B2EF2C4 /* TextLayoutRulesTests.swift */,
@@ -262,9 +277,12 @@
 			isa = PBXGroup;
 			children = (
 				EB6F6549ABEA869A498C0518 /* AccessibilityRule.swift */,
+				AA11111111111111AA111111 /* ColorContrastRules.swift */,
 				AAE7073D6E243E39109A069D /* ContentQualityRules.swift */,
 				59928A78243DF5926DA91900 /* DiscoverabilityRules.swift */,
+				AA33333333333333AA333333 /* GroupingRules.swift */,
 				A8471D5ACF09759DD19C7205 /* InteractionRules.swift */,
+				AA22222222222222AA222222 /* NavigationOrderRules.swift */,
 				58C2111FBC8E95C0CBC922C8 /* RuleEngine.swift */,
 				F143EE05561872C142920855 /* RuleHelpers.swift */,
 				805F643B897AE58DB9E5116A /* SemanticsRules.swift */,
@@ -426,7 +444,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				1D2B0011AEEE6A0998FBA921 /* CollectedElementFactory.swift in Sources */,
+				DD11111111111111DD111111 /* ColorContrastRulesTests.swift in Sources */,
 				08C4D0629A845D3722EF261A /* ContentQualityRulesTests.swift in Sources */,
+				DD33333333333333DD333333 /* GroupingRulesTests.swift in Sources */,
+				DD22222222222222DD222222 /* NavigationOrderRulesTests.swift in Sources */,
 				7E6A9A19FF94C15532318375 /* DemoCatalogViewControllerTests.swift in Sources */,
 				B794AE19ADCB400DDAC30068 /* DiscoverabilityRulesTests.swift in Sources */,
 				E1F090078671EBCADA11AA91 /* InteractionRulesTests.swift in Sources */,
@@ -454,6 +475,9 @@
 			files = (
 				BADEC46384092165B135B752 /* ADAToolkitHomeViewController.swift in Sources */,
 				A11D45CC455BD0601F380CF9 /* AccessibilityRule.swift in Sources */,
+				BB11111111111111BB111111 /* ColorContrastRules.swift in Sources */,
+				BB33333333333333BB333333 /* GroupingRules.swift in Sources */,
+				BB22222222222222BB222222 /* NavigationOrderRules.swift in Sources */,
 				B25C52CBC99B2EBB19DD1882 /* AppDelegate.swift in Sources */,
 				9B6BBCA5EB70F9F4239C78B1 /* BrokenButtonsViewController.swift in Sources */,
 				E018BA9057723414E60A888B /* BrokenFormViewController.swift in Sources */,
@@ -550,6 +574,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = GW4VQUFY73;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ADAhelper/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -567,6 +592,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = GW4VQUFY73;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ADAhelper/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (

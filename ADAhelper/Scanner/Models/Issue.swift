@@ -17,6 +17,9 @@ struct Issue: Codable, Equatable, Identifiable {
         case interaction
         case textLayout = "text_layout"
         case contentQuality = "content_quality"
+        case colorContrast = "color_contrast"
+        case navigationOrder = "navigation_order"
+        case grouping
 
         var displayName: String {
             switch self {
@@ -30,6 +33,12 @@ struct Issue: Codable, Equatable, Identifiable {
                 return "Text & Layout"
             case .contentQuality:
                 return "Content Quality"
+            case .colorContrast:
+                return "Color Contrast"
+            case .navigationOrder:
+                return "Navigation Order"
+            case .grouping:
+                return "Grouping"
             }
         }
     }

@@ -23,4 +23,7 @@ struct CollectedElement: Codable, Equatable {
     let numberOfLines: Int?
     let adjustsFontForContentSizeCategory: Bool
     let textClipped: Bool
+    let foregroundColorHex: String?
+    let backgroundColorHex: String?
+    let depth: Int
 }

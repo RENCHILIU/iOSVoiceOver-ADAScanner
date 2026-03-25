@@ -14,6 +14,9 @@ struct RuleEngine {
                 + InteractionRules.all
                 + TextLayoutRules.all
                 + ContentQualityRules.all
+                + ColorContrastRules.all
+                + NavigationOrderRules.all
+                + GroupingRules.all
         )
     }
 }
